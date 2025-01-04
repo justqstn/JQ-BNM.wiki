@@ -1,7 +1,7 @@
 # Initializing
 ```
 // Call it in the start of your code
-BNM::Initialize();
+IL2CPP::Initialize();
 ```
 
 # Dumping
